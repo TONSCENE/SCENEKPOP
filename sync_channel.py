@@ -289,13 +289,7 @@ def main():
                 pl_map[pid] = pinfo
                 print(f"  - {pinfo['title']}: {len(pinfo['videos'])} videos")
 
-    # Merge any playlist-only (e.g. unlisted) videos into entries so all 15 playlists work
     seen_entry_ids = {e["id"] for e in entries}
-    for pid, pinfo in pl_map.items():
-        for pe in pinfo.get("entries", []):
-            if pe["id"] not in seen_entry_ids:
-                seen_entry_ids.add(pe["id"])
-                entries.append(pe)
 
     # Merge explicit unlisted/extra YouTube video IDs from group_config.json (without duplicating)
     def resolve_explicit_entries(id_list):
@@ -321,10 +315,28 @@ def main():
                 })
         return resolved
 
+    # Prepend latest unlisted/extra videos BEFORE merging playlist-only items so they get full metadata and stay at the top
     extra_entries = resolve_explicit_entries(cfg.get("extra_youtube_ids", []))
     if extra_entries:
         entries = extra_entries + entries
         print(f"Prepended {len(extra_entries)} extra/latest unlisted video(s).")
+
+    # Merge any playlist-only (e.g. unlisted) videos into entries so all 15 playlists work
+    missing_title_pl_ids = []
+    for pid, pinfo in pl_map.items():
+        for pe in pinfo.get("entries", []):
+            if pe["id"] not in seen_entry_ids:
+                if pe.get("title"):
+                    seen_entry_ids.add(pe["id"])
+                    entries.append(pe)
+                else:
+                    missing_title_pl_ids.append(pe["id"])
+
+    if missing_title_pl_ids:
+        pl_resolved = resolve_explicit_entries(missing_title_pl_ids)
+        if pl_resolved:
+            entries.extend(pl_resolved)
+            print(f"Resolved {len(pl_resolved)} playlist-only video(s) with missing flat-playlist title.")
 
     old_unlisted_entries = resolve_explicit_entries(cfg.get("old_unlisted_youtube_ids", []))
     if old_unlisted_entries:
