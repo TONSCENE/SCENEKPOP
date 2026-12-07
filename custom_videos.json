@@ -86,20 +86,8 @@
     "thumb": "images/custom/running_man_ep830.webp",
     "contentType": "variety",
     "subBadge": "ซับไทย",
-    "source": "artplayer",
-    "videoUrl": "https://archive.org/download/scenekpop-running-man-2026-ep830/Running.Man.2026.S01E830.1080p.WEB-DL.H.264-TOnScenery.mp4",
-    "directUrl": "https://archive.org/details/scenekpop-running-man-2026-ep830",
-    "subtitles": [
-      {
-        "name": "ภาษาไทย",
-        "url": "subs/running_man_ep830.th.vtt",
-        "default": true
-      },
-      {
-        "name": "English",
-        "url": "subs/running_man_ep830.en.vtt",
-        "default": false
-      }
-    ]
+    "source": "embed",
+    "embedUrl": "https://archive.org/embed/scenekpop-running-man-2026-ep830",
+    "directUrl": "https://archive.org/details/scenekpop-running-man-2026-ep830"
   }
 ]

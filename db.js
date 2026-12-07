@@ -11,7 +11,7 @@ const sceneDatabase = {
     "totalPatreon": 47,
     "totalGroups": 26,
     "totalPlaylists": 25,
-    "updatedAt": "2026-12-07 19:58"
+    "updatedAt": "2026-12-07 21:50"
   },
   "groups": [
     {
@@ -772,22 +772,11 @@ const sceneDatabase = {
       "playlists": [],
       "contentType": "variety",
       "subBadge": "ซับไทย",
-      "source": "artplayer",
-      "videoUrl": "https://archive.org/download/scenekpop-running-man-2026-ep830/Running.Man.2026.S01E830.1080p.WEB-DL.H.264-TOnScenery.mp4",
-      "embedUrl": "",
+      "source": "embed",
+      "videoUrl": "",
+      "embedUrl": "https://archive.org/embed/scenekpop-running-man-2026-ep830",
       "directUrl": "https://archive.org/details/scenekpop-running-man-2026-ep830",
-      "subtitles": [
-        {
-          "name": "ภาษาไทย",
-          "url": "subs/running_man_ep830.th.vtt",
-          "default": true
-        },
-        {
-          "name": "English",
-          "url": "subs/running_man_ep830.en.vtt",
-          "default": false
-        }
-      ]
+      "subtitles": []
     },
     {
       "num": 2,
@@ -921,7 +910,7 @@ const sceneDatabase = {
     {
       "num": 9,
       "ytId": "r3nUpu1clZY",
-      "title": "RESCENE(리센느) ｜ Wonstradamus ทำนายอนาคตของเมมเบอร์ในอีก 1 เดือนข้างหน้า ｜ 06.12.26",
+      "title": "RESCENE (리센느) | Wonstradamus predicts the future of the members in the next month | 06.12.26",
       "duration": "31:52",
       "durationSec": 1912,
       "thumb": "https://img.youtube.com/vi/r3nUpu1clZY/hqdefault.jpg",
@@ -932,7 +921,7 @@ const sceneDatabase = {
         "PLK0euQjdYbEU"
       ],
       "contentType": "variety",
-      "subBadge": "ซับไทย",
+      "subBadge": "SUBBED",
       "source": "youtube"
     },
     {
@@ -3444,7 +3433,7 @@ const sceneDatabase = {
     {
       "num": 166,
       "ytId": "dDHsCthdHQY",
-      "title": "Hearts2Hearts with Lemon Tang🍋, while A-Meng is a Jeyuk-tang (Spicy Stir-fried Pork) devotee🌶️",
+      "title": "Hearts2Hearts กับ Lemon Tang🍋 ส่วนอาแม็งคือเจยุกตัง (หมูผัดเผ็ด)🌶️ ซับไทย",
       "duration": "25:19",
       "durationSec": 1519,
       "thumb": "https://img.youtube.com/vi/dDHsCthdHQY/hqdefault.jpg",
@@ -3453,7 +3442,7 @@ const sceneDatabase = {
       ],
       "playlists": [],
       "contentType": "variety",
-      "subBadge": "SUBBED",
+      "subBadge": "ซับไทย",
       "source": "youtube"
     },
     {
@@ -3782,7 +3771,7 @@ const sceneDatabase = {
     {
       "num": 188,
       "ytId": "Z3F5PQfE9yA",
-      "title": "Weverse Live มาเจนต้า โชดัน QWER แกะกล่องสุ่ม 28.05.26 ซับไทย",
+      "title": "Weverse Live Magenta Chodan QWER Unboxing 28.05.26 (Thai Subtitles)",
       "duration": "31:14",
       "durationSec": 1874,
       "thumb": "https://img.youtube.com/vi/Z3F5PQfE9yA/hqdefault.jpg",
@@ -3887,7 +3876,7 @@ const sceneDatabase = {
     {
       "num": 195,
       "ytId": "SXTI0cwLF08",
-      "title": "Weverse Live Siyeon QWER Birthday (Thai Subtitles) 16.05.26",
+      "title": "Weverse Live ชียอน QWER วันเกิด ซับไทย 16.05.26",
       "duration": "30:34",
       "durationSec": 1834,
       "thumb": "https://img.youtube.com/vi/SXTI0cwLF08/hqdefault.jpg",
@@ -4277,7 +4266,7 @@ const sceneDatabase = {
     {
       "num": 221,
       "ytId": "VNmQywyCmFg",
-      "title": "เบื้องหลังการถ่ายทำ Hearts2Hearts X LILY BROWN",
+      "title": "Behind the scenes of the Hearts2Hearts X LILY BROWN photoshoot.",
       "duration": "19:48",
       "durationSec": 1188,
       "thumb": "https://img.youtube.com/vi/VNmQywyCmFg/hqdefault.jpg",
@@ -4286,7 +4275,7 @@ const sceneDatabase = {
       ],
       "playlists": [],
       "contentType": "variety",
-      "subBadge": "ซับไทย",
+      "subBadge": "SUBBED",
       "source": "youtube"
     },
     {
