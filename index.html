@@ -1873,7 +1873,7 @@
     </div>
   </div>
 
-  <script src="db.js?v=20261207_1958"></script>
+  <script src="db.js?v=20261207_2148"></script>
   <script>
     const IS_MOBILE_OR_INAPP = /Android|iPhone|iPad|iPod|FBAN|FBAV|Messenger|Line|Instagram|MicroMessenger/i.test(navigator.userAgent);
     const EXT_LINK_ATTRS = IS_MOBILE_OR_INAPP ? '' : 'target="_blank" rel="noopener noreferrer"';
@@ -2189,8 +2189,8 @@
     function orderYoutubeFirst(list, excludePatreon = false) {
       const filtered = excludePatreon ? list.filter(v => v.source !== 'patreon') : list;
       return [
-        ...filtered.filter(v => v.source === 'youtube'),
-        ...filtered.filter(v => v.source !== 'youtube'),
+        ...filtered.filter(v => v.source !== 'patreon'),
+        ...filtered.filter(v => v.source === 'patreon'),
       ];
     }
 
